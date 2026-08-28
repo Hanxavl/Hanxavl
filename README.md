@@ -9,6 +9,7 @@ ___
 
 <h2> Technologies and Tools </h2>
 
-[![My Skills](https://skillicons.dev)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,js,c++,c,nodejs,react,r,vite,vscode,git,github,,wasm)](https://skillicons.dev)
+
 
 
