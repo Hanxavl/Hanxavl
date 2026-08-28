@@ -1,5 +1,4 @@
 <h1> Hans Lao </h1>
----
 
 Hello! 
 
@@ -10,4 +9,5 @@ ___
 
 <h2> Technologies and Tools </h2>
 
-[![My Skills](https://skillicons.dev/iconspy,js,wasm)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev)](https://skillicons.dev)
+
